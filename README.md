@@ -1,4 +1,4 @@
-# [First] [Last]
+# Konrad Sandomierski
 
 Software developer based in Poland.
 
